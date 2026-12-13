@@ -1,0 +1,7 @@
+1fd04bbceb524e4f504f42095656a7cb9b8ca7fd94c30e3ddbc76d3c575df06a  femboyanim-2.3.6.jar
+7bfa579efe1340e6ef1f4e00b3967ae43fbfb51b69352b62efc72bfe579f6f9e  femboy-origin-0.7.0.jar
+78108f8099264a474ffc98aab94ea312db2b954309952fdc6418b2a0373f3abd  femboy-anim-2.3.6-source.zip
+fdc1bb00126095371e8cad2ec4fe84da63b501bdb822d1b5c5c95c20468c13d2  femboyanim-pixel-art-pack-1.20.1.zip
+ce0a4c374bf5eec3c849f53843505e4e3ab488d707f4b1b7073b0f77c20cc626  install-build-l.ps1
+e7e25b93974cb175740e890f9585336390bb8aba09902a752b6b864b67f5b633  README-Build-L.md
+fd665c85513378b4108ae93c98accb87a8bb42b0b71604a9aa21906a5289e141  Quality-Review-Build-L.md
